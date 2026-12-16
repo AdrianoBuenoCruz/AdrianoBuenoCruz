@@ -1,66 +1,52 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="Adriano Bueno — desenvolvimento web e tecnologia para o campo" width="100%">
-</p>
+<img src="assets/banner.svg" width="100%" alt="Adriano Leolino Bueno Cruz • Análise de sistemas, desenvolvimento web e suporte de TI">
 
-## Olá, eu sou o Adriano 👋
+Sou **Adriano**, de Itaberaí, Goiás. Desenvolvo sistemas web na **Infotech Soluções em Sistemas** e sou concluinte de Sistemas de Informação na Universidade Estadual de Goiás (UEG).
 
-Sou estudante de **Sistemas de Informação na Universidade Estadual de Goiás (UEG)** e desenvolvo sistemas web para resolver necessidades do dia a dia. Tenho interesse especial em gestão agrícola, organização de processos e ferramentas que possam ser usadas de verdade.
+Minha experiência no campo influencia a forma como desenvolvo software. Começo pelas perguntas de quem vai usar o sistema. Quanto já foi colhido? Qual máquina está parada? Quanto entrou e saiu do caixa neste mês?
 
-Aqui você encontra projetos acadêmicos e sistemas que desenvolvi em **PHP, MySQL, JavaScript e Java**.
+**Busco oportunidades em análise de sistemas, desenvolvimento web e suporte de TI**, em Goiás ou remotamente.
 
-## Projetos em destaque
+## Gestor Agro
 
-### 🌾 Gestor Agro · versão acadêmica concluída
+**[Ver o código](https://github.com/AdrianoBuenoCruz/gestao-agro) · [Executar localmente](https://github.com/AdrianoBuenoCruz/gestao-agro#executar-localmente) · [Conhecer os módulos](https://github.com/AdrianoBuenoCruz/gestao-agro#funcionalidades)**
 
-Sistema web de gestão agrícola desenvolvido como meu trabalho de conclusão de curso. Reúne **safras, produção, finanças, equipamentos, operações e equipe** em uma aplicação para acompanhar a propriedade rural.
+Na rotina da fazenda, eu via os registros de produção, despesas e manutenção espalhados em lugares diferentes. Desenvolvi o **Gestor Agro** para reunir essas informações em um painel que o produtor pudesse consultar durante a safra.
 
-A versão acadêmica do sistema está concluída; a documentação do TCC está em revisão.
+[![Painel do Gestor Agro com área colhida, máquinas em manutenção, receitas, despesas e produção por cultura](https://raw.githubusercontent.com/AdrianoBuenoCruz/gestao-agro/main/PainelGeral.png)](https://github.com/AdrianoBuenoCruz/gestao-agro)
 
-**PHP · PDO · MySQL · JavaScript · Bootstrap**
+No protótipo, o operador registra a atividade e a máquina utilizada. O gestor acompanha a produção por cultura, compara receitas e despesas e consulta os equipamentos em manutenção.
 
-[**Explorar o Gestor Agro e ver como executar →**](https://github.com/AdrianoBuenoCruz/gestao-agro#executar-localmente)
+- **Arquitetura** — PHP 8 com orientação a objetos e MVC, MySQL e acesso aos dados via PDO.
+- **Interface** — JavaScript, Bootstrap e Chart.js para visualizar indicadores da propriedade.
+- **Acesso** — permissões por perfil, controle de sessão e proteção contra CSRF.
 
-<p align="center">
-  <a href="https://github.com/AdrianoBuenoCruz/gestao-agro">
-    <img src="https://raw.githubusercontent.com/AdrianoBuenoCruz/gestao-agro/main/PainelGeral.png" alt="Painel geral do sistema Gestor Agro" width="720">
-  </a>
-</p>
+Apresentei o projeto como meu TCC na **UEG de Itaberaí**. A banca aprovou o trabalho em **2 de dezembro de 2026** e a versão final foi entregue.
 
-### ☀️ MF Solar Gestão · concluído
+## Outros projetos
 
-Sistema de gestão para uma empresa de energia fotovoltaica. Organiza o percurso **do cadastro do cliente e da proposta comercial à ordem de serviço**, com controle de estoque, financeiro, ponto e relatórios.
+### [MF Solar Gestão](https://github.com/AdrianoBuenoCruz/mf-solar-gestao)
 
-**Autoria e desenvolvimento: Adriano Bueno** · PHP · MySQL · JavaScript
+Uma proposta de energia solar reúne dados do imóvel, dimensionamento, geração estimada e equipamentos. Neste sistema, a equipe comercial pode gerar a proposta em PDF e convertê-la em ordem de serviço para a instalação.
 
-[**Explorar o MF Solar Gestão e ver as funcionalidades →**](https://github.com/AdrianoBuenoCruz/mf-solar-gestao)
+[Conhecer o fluxo comercial](https://github.com/AdrianoBuenoCruz/mf-solar-gestao#como-o-sistema-se-encaixa-na-operação) · PHP 8, PDO, MySQL e JavaScript
 
-### Outros projetos
+### [Arena de Aço](https://github.com/AdrianoBuenoCruz/SaaS-arena-de-Aco-)
 
-| Projeto | O que faz | Tecnologias |
+Plataforma de conteúdo por assinatura. O leitor acessa capítulos, vídeos e a comunidade pelo celular. A equipe administra o catálogo, os planos e o suporte aos assinantes.
+
+[Explorar os recursos](https://github.com/AdrianoBuenoCruz/SaaS-arena-de-Aco-#principais-recursos) · PHP, MySQL e PWA
+
+### Projetos acadêmicos
+
+| Projeto | Aplicação | Tecnologias |
 | --- | --- | --- |
-| [🌱 Horta Municipal](https://github.com/AdrianoBuenoCruz/-Projeto-WEB-MOBILE-FIST) | Projeto acadêmico para gerenciar canteiros, cultivos e colheitas, com interface PWA. | HTML, CSS, JavaScript |
-| [📚 Biblioteca em Java](https://github.com/AdrianoBuenoCruz/Projeto-Java-Biblioteca-Judiciario-Educacional-) | Sistema bibliotecário desenvolvido como projeto educacional. | Java |
+| [Horta Municipal](https://github.com/AdrianoBuenoCruz/-Projeto-WEB-MOBILE-FIST) | Registro de canteiros, cultivos e colheitas em uma aplicação instalável no celular. | HTML, CSS, JavaScript e PWA |
+| [Biblioteca](https://github.com/AdrianoBuenoCruz/Projeto-Java-Biblioteca-Judiciario-Educacional-) | Sistema educacional de gestão bibliotecária. | Java |
 
-## Minhas tecnologias
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-
-## Novidades do Gestor Agro
-
-Esta seção é atualizada semanalmente com o último commit público do projeto.
+## Última atualização do Gestor Agro
 
 <!-- projetos:auto:start -->
-- 24/09/2026 · [Gestor Agro](https://github.com/AdrianoBuenoCruz/gestao-agro/commit/a80efb2e10f9fb724233595229e905522d0371dc) — docs: marca versão acadêmica do Gestor Agro como concluída
+- 16/12/2026 · [Gestor Agro](https://github.com/AdrianoBuenoCruz/gestao-agro/commit/69780795a033339be7873a3911af6557b381548c) — docs: registrar aprovação e entrega do TCC à UEG
 <!-- projetos:auto:end -->
 
----
-
-<p align="center">
-  <a href="https://github.com/AdrianoBuenoCruz?tab=repositories"><strong>Conheça todos os meus repositórios →</strong></a>
-</p>
+[**Ver todos os repositórios →**](https://github.com/AdrianoBuenoCruz?tab=repositories)
