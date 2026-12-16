@@ -43,10 +43,9 @@ Plataforma de conteúdo por assinatura. O leitor acessa capítulos, vídeos e a 
 
 ### Projetos acadêmicos
 
-| Projeto | Aplicação | Tecnologias |
-| --- | --- | --- |
-| [Horta Municipal](https://github.com/AdrianoBuenoCruz/-Projeto-WEB-MOBILE-FIST) | Registro de canteiros, cultivos e colheitas em uma aplicação instalável no celular. | HTML, CSS, JavaScript e PWA |
-| [Biblioteca](https://github.com/AdrianoBuenoCruz/Projeto-Java-Biblioteca-Judiciario-Educacional-) | Sistema educacional de gestão bibliotecária. | Java |
+<a href="https://github.com/AdrianoBuenoCruz/-Projeto-WEB-MOBILE-FIST"><img src="assets/horta.svg" alt="Horta Municipal • Canteiros, cultivos e colheitas pelo celular • HTML, CSS, JavaScript e PWA • Ver código" width="100%"></a>
+
+<a href="https://github.com/AdrianoBuenoCruz/Projeto-Java-Biblioteca-Judiciario-Educacional-"><img src="assets/biblioteca.svg" alt="Biblioteca • Sistema educacional de gestão bibliotecária em Java • Ver código" width="100%"></a>
 
 ### Última atualização do Gestor Agro
 
