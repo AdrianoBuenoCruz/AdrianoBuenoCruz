@@ -1,33 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-  <title id="title">Adriano Bueno</title>
-  <desc id="desc">Desenvolvimento web e tecnologia para o campo</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#102b27"/>
-      <stop offset="0.55" stop-color="#1a4639"/>
-      <stop offset="1" stop-color="#28624b"/>
-    </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".055" stroke-width="1"/>
-    </pattern>
-    <clipPath id="clip">
-      <rect width="1200" height="300" rx="24"/>
-    </clipPath>
-  </defs>
-  <g clip-path="url(#clip)">
-    <rect width="1200" height="300" fill="url(#bg)"/>
-    <rect width="1200" height="300" fill="url(#grid)"/>
-    <circle cx="1070" cy="-45" r="270" fill="none" stroke="#9ec5a8" stroke-opacity=".19" stroke-width="1.5"/>
-    <circle cx="1070" cy="-45" r="205" fill="none" stroke="#9ec5a8" stroke-opacity=".19" stroke-width="1.5"/>
-    <circle cx="1070" cy="-45" r="140" fill="none" stroke="#9ec5a8" stroke-opacity=".19" stroke-width="1.5"/>
-    <path d="M850 300c65-76 132-109 222-117 55-5 94-25 128-56" fill="none" stroke="#e5c682" stroke-opacity=".36" stroke-width="2"/>
-    <path d="M912 300c53-58 100-80 178-85 49-3 75-18 110-44" fill="none" stroke="#e5c682" stroke-opacity=".22" stroke-width="2"/>
-    <rect x="66" y="47" width="54" height="5" rx="2.5" fill="#e5c682"/>
-    <text x="66" y="116" font-family="Arial, Helvetica, sans-serif" font-size="53" font-weight="700" fill="#ffffff">Adriano Bueno</text>
-    <text x="68" y="160" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#e9f3ed">Desenvolvimento web e tecnologia para o campo</text>
-    <rect x="66" y="201" width="330" height="47" rx="23.5" fill="#ffffff" fill-opacity=".11" stroke="#ffffff" stroke-opacity=".2"/>
-    <text x="89" y="231" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600" fill="#ffffff">Sistemas de Informação · UEG</text>
-    <circle cx="1107" cy="242" r="35" fill="#e5c682" fill-opacity=".16"/>
-    <path d="M1091 253c1-16 7-25 17-33 5 12 7 24-2 34m2-23c9-11 18-16 30-16-2 13-7 22-20 28" fill="none" stroke="#e5c682" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="title">
+<title id="title">Adriano Leolino Bueno Cruz | Análise de sistemas, desenvolvimento web e suporte de TI</title>
+<defs>
+<linearGradient id="sky" x2="1" y2=".25"><stop stop-color="#06132b"/><stop offset=".6" stop-color="#0b2350"/><stop offset="1" stop-color="#125bb1"/></linearGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#d4fff7"/><stop offset="1" stop-color="#42d7fc"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#99deff" opacity=".4"/></pattern>
+</defs>
+<rect width="1200" height="300" rx="20" fill="url(#sky)"/>
+<rect x="820" y="18" width="360" height="210" fill="url(#grid)"/>
+<circle cx="1035" cy="135" r="85" fill="url(#sun)"/>
+<circle cx="1035" cy="135" r="103" fill="none" stroke="#a2edff" opacity=".34"/>
+<path d="M760 299Q930 145 1200 103V280Q1200 300 1180 300Z" fill="#0b3365"/>
+<g fill="none" stroke="#4fb6ff" opacity=".7"><path d="M760 299 Q930 145 1199 103"/>
+<path d="M794 299 Q951 153 1199 116"/>
+<path d="M828 299 Q972 161 1199 129"/>
+<path d="M862 299 Q993 169 1199 142"/>
+<path d="M896 299 Q1014 177 1199 155"/>
+<path d="M930 299 Q1035 185 1199 168"/>
+<path d="M964 299 Q1056 193 1199 181"/>
+<path d="M998 299 Q1077 201 1199 194"/>
+<path d="M1032 299 Q1098 209 1199 207"/>
+<path d="M1066 299 Q1119 217 1199 220"/>
+<path d="M1100 299 Q1140 225 1199 233"/>
+<path d="M1134 299 Q1161 233 1199 246"/>
+<path d="M1168 299 Q1182 241 1199 259"/></g>
+<path d="M620 300Q826 61 1160 300Z" fill="#061936"/>
+<g fill="none" stroke="#4ae0d1"><path opacity="0.86" d="M620 299 Q826 61 1160 299"/>
+<path opacity="0.80" d="M640 299 Q826 79 1139 299"/>
+<path opacity="0.75" d="M660 299 Q826 97 1118 299"/>
+<path opacity="0.69" d="M680 299 Q826 115 1097 299"/>
+<path opacity="0.64" d="M700 299 Q826 133 1076 299"/>
+<path opacity="0.58" d="M720 299 Q826 151 1055 299"/>
+<path opacity="0.53" d="M740 299 Q826 169 1034 299"/>
+<path opacity="0.47" d="M760 299 Q826 187 1013 299"/>
+<path opacity="0.42" d="M780 299 Q826 205 992 299"/>
+<path opacity="0.36" d="M800 299 Q826 223 971 299"/>
+<path opacity="0.31" d="M820 299 Q826 241 950 299"/>
+<path opacity="0.26" d="M840 299 Q826 259 929 299"/>
+<path opacity="0.20" d="M860 299 Q826 277 908 299"/></g>
+<g font-family="Arial, sans-serif">
+<path d="M60 63h45" stroke="#5ef5e0" stroke-width="4"/>
+<text x="123" y="69" font-size="17" font-weight="bold" letter-spacing="3" fill="#7ff8ed">SISTEMAS DE INFORMAÇÃO · UEG</text>
+<text x="56" y="144" font-weight="bold" font-size="54" letter-spacing="-1.6" fill="white">Adriano Leolino Bueno Cruz</text>
+<text x="60" y="193" font-size="25" fill="#d2e6ff">Análise de sistemas · Desenvolvimento web · Suporte de TI</text>
+<text x="60" y="254" font-family="monospace" font-size="20" fill="#74e9ef">PHP 8  /  MySQL  /  JavaScript</text>
+</g></svg>
